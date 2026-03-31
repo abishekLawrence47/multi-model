@@ -1,0 +1,401 @@
+prompt,label
+Create a REST API using PHP,CODING
+Design a object oriented programming feature using PHP,CODING
+Develop a Java programming system in Java,CODING
+Build a microservices application with Go,CODING
+Generate neural networks algorithm in Python,CODING
+Write a cybersecurity program to C++,CODING
+Build a cybersecurity application with C#,CODING
+Create a web development using PHP,CODING
+Build a microservices application with PHP,CODING
+Generate database normalization algorithm in C++,CODING
+Write a Git workflow program to Python,CODING
+Design a artificial intelligence feature using C#,CODING
+Develop a Git workflow system in C++,CODING
+Generate software testing algorithm in PHP,CODING
+Build a recursion application with Java,CODING
+Generate DevOps practices algorithm in Go,CODING
+Generate database normalization algorithm in C#,CODING
+Generate software testing algorithm in JavaScript,CODING
+Create a Docker containers using Go,CODING
+Fix this Git workflow error in Go,CODING
+Develop a neural networks system in C#,CODING
+Create a Docker containers using PHP,CODING
+Design a web development feature using JavaScript,CODING
+Build a Git workflow application with C++,CODING
+Design a Git workflow feature using Java,CODING
+Design a REST API feature using JavaScript,CODING
+Fix this machine learning error in PHP,CODING
+Generate CI/CD pipeline algorithm in PHP,CODING
+Create a cybersecurity using JavaScript,CODING
+Develop a cybersecurity system in Java,CODING
+Implement cybersecurity in JavaScript,CODING
+Generate React application algorithm in JavaScript,CODING
+Create a recursion using PHP,CODING
+Create a big data analytics using Python,CODING
+Build a algorithms application with Go,CODING
+Create a Java programming using Java,CODING
+Write a Java programming program to Java,CODING
+Create a data structures using PHP,CODING
+Fix this recursion error in Python,CODING
+Generate Kubernetes algorithm in Java,CODING
+Fix this object oriented programming error in Go,CODING
+Implement operating systems in C#,CODING
+Design a blockchain feature using Python,CODING
+Develop a Python scripting system in Python,CODING
+Design a neural networks feature using Java,CODING
+Develop a neural networks system in Python,CODING
+Write a Kubernetes program to Java,CODING
+Design a CI/CD pipeline feature using C++,CODING
+Design a Python scripting feature using PHP,CODING
+Develop a cloud computing system in Python,CODING
+Create a object oriented programming using PHP,CODING
+Fix this cybersecurity error in C#,CODING
+Write a Java programming program to JavaScript,CODING
+Build a REST API application with C#,CODING
+Implement Kubernetes in C#,CODING
+Fix this binary search error in C++,CODING
+Develop a Kubernetes system in Go,CODING
+Design a neural networks feature using Python,CODING
+Implement cloud computing in Go,CODING
+Implement Kubernetes in C#,CODING
+Fix this deep learning error in C++,CODING
+Fix this database normalization error in C#,CODING
+Fix this cybersecurity error in C#,CODING
+Write a microservices program to C#,CODING
+Fix this software testing error in C++,CODING
+Design a blockchain feature using C++,CODING
+Develop a Kubernetes system in PHP,CODING
+Fix this Python scripting error in C#,CODING
+Implement SQL queries in Java,CODING
+Generate blockchain algorithm in PHP,CODING
+Fix this big data analytics error in C#,CODING
+Create a SQL queries using JavaScript,CODING
+Generate object oriented programming algorithm in C#,CODING
+Develop a Git workflow system in C++,CODING
+Build a database normalization application with Python,CODING
+Generate binary search algorithm in JavaScript,CODING
+Write a Git workflow program to C++,CODING
+Create a cybersecurity using C#,CODING
+Design a cloud computing feature using C++,CODING
+Write a recursion program to JavaScript,CODING
+Generate software testing algorithm in JavaScript,CODING
+Write a binary search program to Python,CODING
+Develop a multithreading system in Python,CODING
+Write a neural networks program to C++,CODING
+Create a REST API using Python,CODING
+Design a big data analytics feature using JavaScript,CODING
+Generate blockchain algorithm in Java,CODING
+Fix this CI/CD pipeline error in Java,CODING
+Generate algorithms algorithm in Java,CODING
+Fix this microservices error in C++,CODING
+Implement CI/CD pipeline in JavaScript,CODING
+Design a Kubernetes feature using Go,CODING
+Write a SQL queries program to C#,CODING
+Implement microservices in Java,CODING
+Create a big data analytics using Go,CODING
+Develop a software testing system in Java,CODING
+Develop a artificial intelligence system in Python,CODING
+Create a object oriented programming using Go,CODING
+Fix this software testing error in C++,CODING
+Write a React application program to PHP,CODING
+Explain the concept of blockchain,EXPLANATION
+Describe big data analytics in detail,EXPLANATION
+What is web development,EXPLANATION
+Describe React application in detail,EXPLANATION
+What are the basics of big data analytics,EXPLANATION
+What are the basics of big data analytics,EXPLANATION
+Explain how Git workflow works,EXPLANATION
+Give an overview of cloud computing,EXPLANATION
+Explain the concept of Spring Boot API,EXPLANATION
+Describe SQL queries in detail,EXPLANATION
+Explain the concept of blockchain,EXPLANATION
+What is Git workflow,EXPLANATION
+What are the basics of artificial intelligence,EXPLANATION
+Explain the concept of operating systems,EXPLANATION
+Give an overview of software testing,EXPLANATION
+Describe React application in detail,EXPLANATION
+Define operating systems,EXPLANATION
+Describe Git workflow in detail,EXPLANATION
+Give an overview of REST API,EXPLANATION
+Explain the concept of software testing,EXPLANATION
+What is machine learning,EXPLANATION
+What is multithreading,EXPLANATION
+Explain how database normalization works,EXPLANATION
+Explain how Spring Boot API works,EXPLANATION
+Explain the concept of blockchain,EXPLANATION
+Define Java programming,EXPLANATION
+What are the basics of web development,EXPLANATION
+Explain the concept of blockchain,EXPLANATION
+Explain how Docker containers works,EXPLANATION
+Explain Kubernetes,EXPLANATION
+Describe big data analytics in detail,EXPLANATION
+What is React application,EXPLANATION
+Give an overview of cybersecurity,EXPLANATION
+Explain the concept of Kubernetes,EXPLANATION
+What are the basics of data structures,EXPLANATION
+Explain the concept of DevOps practices,EXPLANATION
+Define data structures,EXPLANATION
+What are the basics of algorithms,EXPLANATION
+What is object oriented programming,EXPLANATION
+Explain data structures,EXPLANATION
+Describe data structures in detail,EXPLANATION
+Explain the concept of cybersecurity,EXPLANATION
+What is Spring Boot API,EXPLANATION
+Explain the concept of machine learning,EXPLANATION
+Explain the concept of machine learning,EXPLANATION
+What is artificial intelligence,EXPLANATION
+Explain recursion,EXPLANATION
+Describe microservices in detail,EXPLANATION
+Explain Git workflow,EXPLANATION
+Explain the concept of microservices,EXPLANATION
+What is deep learning,EXPLANATION
+Describe Docker containers in detail,EXPLANATION
+What is software testing,EXPLANATION
+Describe big data analytics in detail,EXPLANATION
+Explain the concept of Spring Boot API,EXPLANATION
+Describe Kubernetes in detail,EXPLANATION
+Explain the concept of operating systems,EXPLANATION
+What is Java programming,EXPLANATION
+Explain React application,EXPLANATION
+Define object oriented programming,EXPLANATION
+Explain how web development works,EXPLANATION
+What are the basics of blockchain,EXPLANATION
+Describe neural networks in detail,EXPLANATION
+What is Spring Boot API,EXPLANATION
+Explain the concept of Python scripting,EXPLANATION
+What is database normalization,EXPLANATION
+Explain Kubernetes,EXPLANATION
+Explain how Java programming works,EXPLANATION
+Define artificial intelligence,EXPLANATION
+What is database normalization,EXPLANATION
+Explain how REST API works,EXPLANATION
+Describe recursion in detail,EXPLANATION
+Give an overview of neural networks,EXPLANATION
+What are the basics of web development,EXPLANATION
+Explain machine learning,EXPLANATION
+What is Java programming,EXPLANATION
+Explain the concept of Docker containers,EXPLANATION
+Explain how algorithms works,EXPLANATION
+Define cybersecurity,EXPLANATION
+Give an overview of cloud computing,EXPLANATION
+What is big data analytics,EXPLANATION
+Describe Spring Boot API in detail,EXPLANATION
+What is cloud computing,EXPLANATION
+Describe data structures in detail,EXPLANATION
+What is REST API,EXPLANATION
+Describe database normalization in detail,EXPLANATION
+Explain software testing,EXPLANATION
+Explain the concept of REST API,EXPLANATION
+What is data structures,EXPLANATION
+Define neural networks,EXPLANATION
+Explain how neural networks works,EXPLANATION
+What are the basics of neural networks,EXPLANATION
+What is object oriented programming,EXPLANATION
+What is recursion,EXPLANATION
+What are the basics of deep learning,EXPLANATION
+Give an overview of operating systems,EXPLANATION
+Give an overview of object oriented programming,EXPLANATION
+Explain the concept of Git workflow,EXPLANATION
+What is REST API,EXPLANATION
+Give an overview of Git workflow,EXPLANATION
+Why is neural networks necessary,REASONING
+What are the advantages of blockchain,REASONING
+Why should we use operating systems,REASONING
+Why is CI/CD pipeline important,REASONING
+What are the advantages of REST API,REASONING
+Why is Git workflow beneficial,REASONING
+Why should we use binary search,REASONING
+What are the advantages of machine learning,REASONING
+Why does software testing happen,REASONING
+Why should we use recursion,REASONING
+Why is database normalization important,REASONING
+Why does SQL queries matter,REASONING
+Why should we use algorithms,REASONING
+Why is blockchain beneficial,REASONING
+Why does Git workflow happen,REASONING
+Why is object oriented programming important,REASONING
+What are the advantages of neural networks,REASONING
+Why is SQL queries beneficial,REASONING
+What are the advantages of React application,REASONING
+Why does Docker containers matter,REASONING
+Why is multithreading beneficial,REASONING
+Why is blockchain important,REASONING
+Why should we use blockchain,REASONING
+Why does object oriented programming happen,REASONING
+Why does microservices happen,REASONING
+What are the advantages of Python scripting,REASONING
+Why is Java programming beneficial,REASONING
+Why is machine learning widely used,REASONING
+What are the advantages of SQL queries,REASONING
+Why is cybersecurity necessary,REASONING
+Why is Docker containers widely used,REASONING
+Why is React application necessary,REASONING
+Why is Java programming widely used,REASONING
+Why does web development matter,REASONING
+Why should we use artificial intelligence,REASONING
+Why does algorithms happen,REASONING
+Why is big data analytics important,REASONING
+Why is big data analytics widely used,REASONING
+Why does algorithms happen,REASONING
+Why does software testing matter,REASONING
+Why is Git workflow widely used,REASONING
+Why is Git workflow widely used,REASONING
+Why is REST API widely used,REASONING
+Why does deep learning happen,REASONING
+Why does Kubernetes matter,REASONING
+Why does SQL queries happen,REASONING
+Why does neural networks happen,REASONING
+Why does algorithms happen,REASONING
+Why should we use recursion,REASONING
+Why does machine learning matter,REASONING
+Why is neural networks widely used,REASONING
+Why is microservices necessary,REASONING
+Why is Python scripting widely used,REASONING
+Why is artificial intelligence necessary,REASONING
+Why is cloud computing important,REASONING
+Why should we use web development,REASONING
+Why is deep learning beneficial,REASONING
+Why does CI/CD pipeline happen,REASONING
+Why does React application happen,REASONING
+Why does CI/CD pipeline happen,REASONING
+Why is SQL queries necessary,REASONING
+Why should we use Kubernetes,REASONING
+Why does Spring Boot API matter,REASONING
+Why does binary search matter,REASONING
+Why is artificial intelligence important,REASONING
+Why does React application happen,REASONING
+What are the advantages of Git workflow,REASONING
+Why does blockchain happen,REASONING
+What are the advantages of React application,REASONING
+Why does big data analytics matter,REASONING
+Why is Java programming important,REASONING
+Why does recursion matter,REASONING
+Why is Kubernetes widely used,REASONING
+Why does Spring Boot API happen,REASONING
+Why is deep learning beneficial,REASONING
+Why is Git workflow beneficial,REASONING
+Why should we use Git workflow,REASONING
+Why does blockchain happen,REASONING
+What are the advantages of multithreading,REASONING
+Why is multithreading important,REASONING
+Why does Git workflow happen,REASONING
+Why is multithreading important,REASONING
+Why is object oriented programming important,REASONING
+Why does object oriented programming matter,REASONING
+Why is data structures widely used,REASONING
+Why is Java programming widely used,REASONING
+Why is database normalization necessary,REASONING
+Why does Git workflow matter,REASONING
+Why is recursion beneficial,REASONING
+Why is artificial intelligence beneficial,REASONING
+Why does big data analytics matter,REASONING
+Why is artificial intelligence important,REASONING
+What are the advantages of deep learning,REASONING
+Why does DevOps practices matter,REASONING
+Why is operating systems necessary,REASONING
+Why is binary search beneficial,REASONING
+Why should we use binary search,REASONING
+Why does Docker containers happen,REASONING
+Why is deep learning important,REASONING
+What are the advantages of software testing,REASONING
+Summarize cybersecurity,SUMMARY
+Summarize the following topic: big data analytics,SUMMARY
+Summarize the following topic: blockchain,SUMMARY
+Summarize the main ideas of algorithms,SUMMARY
+Summarize the main ideas of binary search,SUMMARY
+Provide a summary of web development,SUMMARY
+Create a summary for cybersecurity,SUMMARY
+Summarize the key points of machine learning,SUMMARY
+Create a summary for Docker containers,SUMMARY
+Summarize the key points of database normalization,SUMMARY
+Write a short summary about microservices,SUMMARY
+Summarize the main ideas of cloud computing,SUMMARY
+Summarize Python scripting,SUMMARY
+Create a summary for React application,SUMMARY
+Summarize the main ideas of Git workflow,SUMMARY
+Summarize the main ideas of Git workflow,SUMMARY
+Summarize the key points of recursion,SUMMARY
+Create a summary for web development,SUMMARY
+Summarize the main ideas of blockchain,SUMMARY
+Create a summary for big data analytics,SUMMARY
+Provide a summary of SQL queries,SUMMARY
+Give a brief summary of microservices,SUMMARY
+Write a short summary about neural networks,SUMMARY
+Give a brief summary of database normalization,SUMMARY
+Write a short summary about REST API,SUMMARY
+Summarize the key points of cloud computing,SUMMARY
+Create a summary for microservices,SUMMARY
+Create a summary for Java programming,SUMMARY
+Give a brief summary of multithreading,SUMMARY
+Summarize the main ideas of software testing,SUMMARY
+Summarize the main ideas of data structures,SUMMARY
+Provide a summary of blockchain,SUMMARY
+Create a summary for deep learning,SUMMARY
+Give a brief summary of data structures,SUMMARY
+Summarize the main ideas of database normalization,SUMMARY
+Create a summary for software testing,SUMMARY
+Summarize the key points of object oriented programming,SUMMARY
+Give a brief summary of Git workflow,SUMMARY
+Summarize the following topic: SQL queries,SUMMARY
+Summarize REST API,SUMMARY
+Create a summary for machine learning,SUMMARY
+Summarize DevOps practices,SUMMARY
+Write a short summary about big data analytics,SUMMARY
+Give a brief summary of artificial intelligence,SUMMARY
+Give a brief summary of cloud computing,SUMMARY
+Create a summary for SQL queries,SUMMARY
+Summarize the main ideas of cloud computing,SUMMARY
+Provide a summary of software testing,SUMMARY
+Provide a summary of multithreading,SUMMARY
+Create a summary for microservices,SUMMARY
+Write a short summary about operating systems,SUMMARY
+Give a brief summary of deep learning,SUMMARY
+Summarize the key points of DevOps practices,SUMMARY
+Write a short summary about React application,SUMMARY
+Write a short summary about Python scripting,SUMMARY
+Create a summary for cloud computing,SUMMARY
+Summarize the key points of CI/CD pipeline,SUMMARY
+Give a brief summary of big data analytics,SUMMARY
+Give a brief summary of algorithms,SUMMARY
+Write a short summary about data structures,SUMMARY
+Summarize the key points of CI/CD pipeline,SUMMARY
+Summarize the following topic: database normalization,SUMMARY
+Summarize the following topic: algorithms,SUMMARY
+Give a brief summary of web development,SUMMARY
+Give a brief summary of operating systems,SUMMARY
+Write a short summary about cybersecurity,SUMMARY
+Summarize cybersecurity,SUMMARY
+Write a short summary about algorithms,SUMMARY
+Summarize the key points of React application,SUMMARY
+Summarize the following topic: data structures,SUMMARY
+Summarize database normalization,SUMMARY
+Write a short summary about artificial intelligence,SUMMARY
+Write a short summary about web development,SUMMARY
+Write a short summary about big data analytics,SUMMARY
+Write a short summary about React application,SUMMARY
+Summarize the main ideas of cloud computing,SUMMARY
+Summarize the following topic: deep learning,SUMMARY
+Create a summary for microservices,SUMMARY
+Summarize the main ideas of machine learning,SUMMARY
+Summarize object oriented programming,SUMMARY
+Write a short summary about Java programming,SUMMARY
+Write a short summary about machine learning,SUMMARY
+Provide a summary of REST API,SUMMARY
+Give a brief summary of deep learning,SUMMARY
+Summarize the following topic: database normalization,SUMMARY
+Summarize the key points of blockchain,SUMMARY
+Create a summary for database normalization,SUMMARY
+Summarize the main ideas of web development,SUMMARY
+Summarize software testing,SUMMARY
+Provide a summary of microservices,SUMMARY
+Summarize the main ideas of artificial intelligence,SUMMARY
+Write a short summary about DevOps practices,SUMMARY
+Write a short summary about cybersecurity,SUMMARY
+Provide a summary of cloud computing,SUMMARY
+Summarize the main ideas of DevOps practices,SUMMARY
+Summarize the key points of neural networks,SUMMARY
+Summarize the main ideas of web development,SUMMARY
+Provide a summary of CI/CD pipeline,SUMMARY
+Summarize the main ideas of database normalization,SUMMARY
+Write a short summary about cloud computing,SUMMARY
